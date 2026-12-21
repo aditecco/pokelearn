@@ -45,9 +45,6 @@
     "@oclif/core": {
       "minimatch": "^11.0.8"
     },
-    "@typescript-eslint/typescript-estree": {
-      "minimatch": "^11.0.8"
-    },
     "undici": "^7.30.2"
   }
 }
