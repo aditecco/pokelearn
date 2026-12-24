@@ -44,7 +44,6 @@
     "smol-toml": "^1.9.1",
     "@oclif/core": {
       "minimatch": "^11.0.8"
-    },
-    "undici": "^7.30.2"
+    }
   }
 }
